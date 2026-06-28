@@ -1,0 +1,13 @@
+{
+  "n_records": 10000,
+  "n_anomalies": 500,
+  "anomaly_rate": 0.05,
+  "contamination": 0.05,
+  "score_percentiles": {
+    "p5": 0.0,
+    "p25": 0.02306,
+    "p50": 0.03812,
+    "p75": 0.05203,
+    "p95": 0.06835
+  }
+}

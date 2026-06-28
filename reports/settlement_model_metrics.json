@@ -1,0 +1,47 @@
+{
+  "target": "is_settlement_failed",
+  "n_train": 8000,
+  "n_test": 2000,
+  "cv_roc_auc_mean": 0.988,
+  "cv_roc_auc_std": 0.0012,
+  "models": [
+    {
+      "model": "LogisticRegression",
+      "roc_auc": 0.9783,
+      "avg_precision": 0.9144,
+      "precision_class1": 0.6925,
+      "recall_class1": 0.936,
+      "f1_class1": 0.796,
+      "support_class1": 344,
+      "confusion_matrix": [
+        [
+          1513,
+          143
+        ],
+        [
+          22,
+          322
+        ]
+      ]
+    },
+    {
+      "model": "XGBoost",
+      "roc_auc": 0.9883,
+      "avg_precision": 0.9455,
+      "precision_class1": 0.8062,
+      "recall_class1": 0.907,
+      "f1_class1": 0.8536,
+      "support_class1": 344,
+      "confusion_matrix": [
+        [
+          1581,
+          75
+        ],
+        [
+          32,
+          312
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "settlement": [
+    {
+      "model": "Settlement LR",
+      "roc_auc": 0.9783,
+      "avg_precision": 0.9144,
+      "recall_1": 0.936,
+      "precision_1": 0.6925,
+      "f1_1": 0.796
+    },
+    {
+      "model": "Settlement XGB",
+      "roc_auc": 0.9883,
+      "avg_precision": 0.9455,
+      "recall_1": 0.907,
+      "precision_1": 0.8062,
+      "f1_1": 0.8536
+    }
+  ],
+  "sla": [
+    {
+      "model": "SLA LR",
+      "roc_auc": 0.9769,
+      "avg_precision": 0.8937,
+      "recall_1": 0.9442,
+      "precision_1": 0.8074,
+      "f1_1": 0.8705
+    },
+    {
+      "model": "SLA RF",
+      "roc_auc": 0.9817,
+      "avg_precision": 0.9456,
+      "recall_1": 0.9463,
+      "precision_1": 0.8092,
+      "f1_1": 0.8724
+    }
+  ],
+  "anomaly": {
+    "n_records": 10000,
+    "n_anomalies": 500,
+    "anomaly_rate": 0.05,
+    "contamination": 0.05,
+    "score_percentiles": {
+      "p5": 0.0,
+      "p25": 0.02306,
+      "p50": 0.03812,
+      "p75": 0.05203,
+      "p95": 0.06835
+    }
+  }
+}

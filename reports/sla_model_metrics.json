@@ -1,0 +1,109 @@
+{
+  "target": "is_sla_breached",
+  "n_train": 8000,
+  "n_test": 2000,
+  "cv_roc_auc_mean": 0.9778,
+  "cv_roc_auc_std": 0.0048,
+  "top_features": [
+    {
+      "feature": "exception_age_hours",
+      "importance": 0.4418
+    },
+    {
+      "feature": "exception_type_NONE",
+      "importance": 0.17451
+    },
+    {
+      "feature": "sla_deadline_hours",
+      "importance": 0.11386
+    },
+    {
+      "feature": "confirmation_status_CONFIRMED",
+      "importance": 0.04144
+    },
+    {
+      "feature": "exception_type_CONFIRMATION_DELAY",
+      "importance": 0.03015
+    },
+    {
+      "feature": "confirmation_status_UNCONFIRMED",
+      "importance": 0.02536
+    },
+    {
+      "feature": "notional_amount",
+      "importance": 0.01577
+    },
+    {
+      "feature": "counterparty_risk_score",
+      "importance": 0.01548
+    },
+    {
+      "feature": "market_volatility_score",
+      "importance": 0.01497
+    },
+    {
+      "feature": "previous_counterparty_failure_rate",
+      "importance": 0.01407
+    },
+    {
+      "feature": "confirmation_status_DISPUTED",
+      "importance": 0.01391
+    },
+    {
+      "feature": "exception_type_SSI_MISSING",
+      "importance": 0.01127
+    },
+    {
+      "feature": "exception_type_NOSTRO_BREAK",
+      "importance": 0.00823
+    },
+    {
+      "feature": "exception_type_MATCHING_BREAK",
+      "importance": 0.00767
+    },
+    {
+      "feature": "confirmation_status_PENDING",
+      "importance": 0.00472
+    }
+  ],
+  "models": [
+    {
+      "model": "LogisticRegression",
+      "roc_auc": 0.9769,
+      "avg_precision": 0.8937,
+      "precision_class1": 0.8074,
+      "recall_class1": 0.9442,
+      "f1_class1": 0.8705,
+      "support_class1": 484,
+      "confusion_matrix": [
+        [
+          1407,
+          109
+        ],
+        [
+          27,
+          457
+        ]
+      ]
+    },
+    {
+      "model": "RandomForest",
+      "roc_auc": 0.9817,
+      "avg_precision": 0.9456,
+      "precision_class1": 0.8092,
+      "recall_class1": 0.9463,
+      "f1_class1": 0.8724,
+      "support_class1": 484,
+      "confusion_matrix": [
+        [
+          1408,
+          108
+        ],
+        [
+          26,
+          458
+        ]
+      ]
+    }
+  ]
+}

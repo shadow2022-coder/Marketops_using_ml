@@ -5,4 +5,17 @@ __pycache__/
 data/*.csv
 models/
 .env
+*.dbquestions.txt
+questions.md
+
+# Local/private files
+questions.txt
+questions.md
+marketops.db
+*.db
+
+# Local/private files
+questions.txt
+questions.md
+marketops.db
 *.db
